@@ -10,6 +10,7 @@ For the full list of settings and their values, see
 https://docs.djangoproject.com/en/3.2/ref/settings/
 """
 
+import importlib.util
 import os
 
 # Build paths inside the project like this: os.path.join(PROJECT_DIR, ...)
@@ -41,7 +42,6 @@ INSTALLED_APPS = [
     'bakerydemo.locations',
     'bakerydemo.search',
 
-    'wagtail.contrib.search_promotions',
     'wagtail.contrib.forms',
     'wagtail.contrib.redirects',
     'wagtail.embeds',
@@ -54,15 +54,15 @@ INSTALLED_APPS = [
     'wagtail.admin',
     'wagtail.api.v2',
     'wagtail.locales',
-    'wagtail.contrib.modeladmin',
+    'wagtail_modeladmin',
     'wagtail.contrib.routable_page',
+    'wagtail.contrib.search_promotions',
     'wagtail.contrib.simple_translation',
-    'wagtail.core',
+    'wagtail',
 
     'rest_framework',
     'modelcluster',
     'taggit',
-    'wagtailfontawesome',
     'debug_toolbar',
 
     'django.contrib.admin',
@@ -97,6 +97,9 @@ TEMPLATES = [
         'DIRS': ['bakerydemo/templates', ],
         'APP_DIRS': True,
         'OPTIONS': {
+            'libraries': {
+                'wagtailfontawesome': 'wagtailfontawesome.templatetags.wagtailfontawesome',
+            },
             'context_processors': [
                 'django.template.context_processors.debug',
                 'django.template.context_processors.request',
@@ -164,6 +167,9 @@ STATICFILES_FINDERS = [
 
 STATICFILES_DIRS = [
     os.path.join(PROJECT_DIR, 'static'),
+    # wagtailfontawesome 1.2.1 의 wagtail_hooks 가 Wagtail 8 에서 import 에 실패한다(wagtail.core 를 부름).
+    # 앱으로 올리지 않고, 공개 화면의 템플릿 태그와 정적 파일만 쓴다. 관리자 화면 아이콘 CSS 는 빠진다.
+    os.path.join(os.path.dirname(importlib.util.find_spec('wagtailfontawesome').origin), 'static'),
 ]
 
 STATIC_ROOT = os.path.join(PROJECT_DIR, 'collect_static')
