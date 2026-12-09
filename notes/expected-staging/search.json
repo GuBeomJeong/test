@@ -1,0 +1,357 @@
+{
+ "s1": {
+  "anpan": {
+   "results": [
+    [
+     "Anpan",
+     "/breads/anpan/"
+    ]
+   ],
+   "status": 200
+  },
+  "baking": {
+   "results": [
+    [
+     "Bammy",
+     "/breads/bammy/"
+    ],
+    [
+     "Tracking Wild Yeast",
+     "/blog/wild-yeast/"
+    ],
+    [
+     "Bread and Circuses",
+     "/blog/bread-circuses/"
+    ],
+    [
+     "The Great Icelandic Baking Show",
+     "/blog/icelandic-baking/"
+    ],
+    [
+     "The Joy of (Baking) Soda",
+     "/blog/joy-baking-soda/"
+    ]
+   ],
+   "status": 200
+  },
+  "bread": {
+   "results": [
+    [
+     "Bagel",
+     "/breads/bagel/"
+    ],
+    [
+     "Black bread",
+     "/breads/black-bread/"
+    ],
+    [
+     "Bread and Circuses",
+     "/blog/bread-circuses/"
+    ],
+    [
+     "The Great Icelandic Baking Show",
+     "/blog/icelandic-baking/"
+    ],
+    [
+     "The Joy of (Baking) Soda",
+     "/blog/joy-baking-soda/"
+    ],
+    [
+     "The Greatest Thing Since Sliced Bread",
+     "/blog/sliced-bread/"
+    ]
+   ],
+   "status": 200
+  },
+  "iceland": {
+   "results": [
+    [
+     "Hof",
+     "/locations/new-york/"
+    ],
+    [
+     "Reykjavik",
+     "/locations/reykjavik/"
+    ],
+    [
+     "Vik",
+     "/locations/london/"
+    ],
+    [
+     "Selfoss",
+     "/locations/wellington/"
+    ],
+    [
+     "Höfn",
+     "/locations/hofn/"
+    ],
+    [
+     "Akranes",
+     "/locations/akranes/"
+    ],
+    [
+     "The Great Icelandic Baking Show",
+     "/blog/icelandic-baking/"
+    ]
+   ],
+   "status": 200
+  }
+ },
+ "s2": {
+  "Iceland": [
+   [
+    "Hof",
+    "/locations/new-york/"
+   ],
+   [
+    "Reykjavik",
+    "/locations/reykjavik/"
+   ],
+   [
+    "Vik",
+    "/locations/london/"
+   ],
+   [
+    "Selfoss",
+    "/locations/wellington/"
+   ],
+   [
+    "Höfn",
+    "/locations/hofn/"
+   ],
+   [
+    "Akranes",
+    "/locations/akranes/"
+   ],
+   [
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/"
+   ]
+  ],
+  "Laugavegur": [
+   [
+    "Reykjavik",
+    "/locations/reykjavik/"
+   ]
+  ],
+  "Reykjavik": [
+   [
+    "Reykjavik",
+    "/locations/reykjavik/"
+   ]
+  ],
+  "Vik": [
+   [
+    "Vik",
+    "/locations/london/"
+   ]
+  ],
+  "Wellington": [],
+  "london": []
+ },
+ "s3": {
+  "/search/": {
+   "results": [],
+   "status": 200,
+   "text": "Wagtail demo bakery The Wagtail Bakery Search results You didn’t search for anything!"
+  },
+  "/search/?q=": {
+   "results": [],
+   "status": 200,
+   "text": "Wagtail demo bakery The Wagtail Bakery Search results You didn’t search for anything!"
+  },
+  "/search/?q=zzzzzz": {
+   "results": [],
+   "status": 200,
+   "text": "Wagtail demo bakery The Wagtail Bakery Search results No results found"
+  }
+ },
+ "s4": {
+  "backend": "wagtail.search.backends.database",
+  "hits_after_two_searches": 2,
+  "paging": {
+   "pagetest": {
+    "&page=0": {
+     "page_links": [],
+     "results": [
+      "/breads/pagetest-10/",
+      "/breads/pagetest-11/"
+     ],
+     "status": 200
+    },
+    "&page=1": {
+     "page_links": [],
+     "results": [
+      "/breads/pagetest-00/",
+      "/breads/pagetest-01/",
+      "/breads/pagetest-02/",
+      "/breads/pagetest-03/",
+      "/breads/pagetest-04/",
+      "/breads/pagetest-05/",
+      "/breads/pagetest-06/",
+      "/breads/pagetest-07/",
+      "/breads/pagetest-08/",
+      "/breads/pagetest-09/"
+     ],
+     "status": 200
+    },
+    "&page=2": {
+     "page_links": [],
+     "results": [
+      "/breads/pagetest-10/",
+      "/breads/pagetest-11/"
+     ],
+     "status": 200
+    },
+    "&page=3": {
+     "page_links": [],
+     "results": [
+      "/breads/pagetest-10/",
+      "/breads/pagetest-11/"
+     ],
+     "status": 200
+    },
+    "&page=99": {
+     "page_links": [],
+     "results": [
+      "/breads/pagetest-10/",
+      "/breads/pagetest-11/"
+     ],
+     "status": 200
+    },
+    "&page=abc": {
+     "page_links": [],
+     "results": [
+      "/breads/pagetest-00/",
+      "/breads/pagetest-01/",
+      "/breads/pagetest-02/",
+      "/breads/pagetest-03/",
+      "/breads/pagetest-04/",
+      "/breads/pagetest-05/",
+      "/breads/pagetest-06/",
+      "/breads/pagetest-07/",
+      "/breads/pagetest-08/",
+      "/breads/pagetest-09/"
+     ],
+     "status": 200
+    },
+    "(없음)": {
+     "page_links": [],
+     "results": [
+      "/breads/pagetest-00/",
+      "/breads/pagetest-01/",
+      "/breads/pagetest-02/",
+      "/breads/pagetest-03/",
+      "/breads/pagetest-04/",
+      "/breads/pagetest-05/",
+      "/breads/pagetest-06/",
+      "/breads/pagetest-07/",
+      "/breads/pagetest-08/",
+      "/breads/pagetest-09/"
+     ],
+     "status": 200
+    }
+   },
+   "pie": {
+    "&page=0": {
+     "page_links": [],
+     "results": [
+      "/locations/new-york/",
+      "/locations/reykjavik/",
+      "/locations/london/",
+      "/locations/wellington/",
+      "/locations/hofn/",
+      "/locations/akranes/",
+      "/blog/sliced-bread/",
+      "/blog/desserts-benefits/"
+     ],
+     "status": 200
+    },
+    "&page=1": {
+     "page_links": [],
+     "results": [
+      "/locations/new-york/",
+      "/locations/reykjavik/",
+      "/locations/london/",
+      "/locations/wellington/",
+      "/locations/hofn/",
+      "/locations/akranes/",
+      "/blog/sliced-bread/",
+      "/blog/desserts-benefits/"
+     ],
+     "status": 200
+    },
+    "&page=2": {
+     "page_links": [],
+     "results": [
+      "/locations/new-york/",
+      "/locations/reykjavik/",
+      "/locations/london/",
+      "/locations/wellington/",
+      "/locations/hofn/",
+      "/locations/akranes/",
+      "/blog/sliced-bread/",
+      "/blog/desserts-benefits/"
+     ],
+     "status": 200
+    },
+    "&page=3": {
+     "page_links": [],
+     "results": [
+      "/locations/new-york/",
+      "/locations/reykjavik/",
+      "/locations/london/",
+      "/locations/wellington/",
+      "/locations/hofn/",
+      "/locations/akranes/",
+      "/blog/sliced-bread/",
+      "/blog/desserts-benefits/"
+     ],
+     "status": 200
+    },
+    "&page=99": {
+     "page_links": [],
+     "results": [
+      "/locations/new-york/",
+      "/locations/reykjavik/",
+      "/locations/london/",
+      "/locations/wellington/",
+      "/locations/hofn/",
+      "/locations/akranes/",
+      "/blog/sliced-bread/",
+      "/blog/desserts-benefits/"
+     ],
+     "status": 200
+    },
+    "&page=abc": {
+     "page_links": [],
+     "results": [
+      "/locations/new-york/",
+      "/locations/reykjavik/",
+      "/locations/london/",
+      "/locations/wellington/",
+      "/locations/hofn/",
+      "/locations/akranes/",
+      "/blog/sliced-bread/",
+      "/blog/desserts-benefits/"
+     ],
+     "status": 200
+    },
+    "(없음)": {
+     "page_links": [],
+     "results": [
+      "/locations/new-york/",
+      "/locations/reykjavik/",
+      "/locations/london/",
+      "/locations/wellington/",
+      "/locations/hofn/",
+      "/locations/akranes/",
+      "/blog/sliced-bread/",
+      "/blog/desserts-benefits/"
+     ],
+     "status": 200
+    }
+   }
+  }
+ }
+}

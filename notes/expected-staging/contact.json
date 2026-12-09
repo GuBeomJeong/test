@@ -1,0 +1,116 @@
+{
+ "c1": {
+  "fields": [
+   {
+    "default": null,
+    "label": "Subject",
+    "name": "subject",
+    "options": [],
+    "required": true,
+    "type": "text"
+   },
+   {
+    "default": null,
+    "label": "Your Name",
+    "name": "your_name",
+    "options": [],
+    "required": true,
+    "type": "text"
+   },
+   {
+    "default": "you@example.com",
+    "label": "Your Email",
+    "name": "your_email",
+    "options": [],
+    "required": true,
+    "type": "email"
+   },
+   {
+    "default": null,
+    "label": "Purpose",
+    "name": "purpose",
+    "options": [
+     "Comment",
+     "Question",
+     "Feedback"
+    ],
+    "required": false,
+    "type": "select"
+   },
+   {
+    "default": null,
+    "label": "Body",
+    "name": "body",
+    "options": [],
+    "required": true,
+    "type": "textarea"
+   }
+  ],
+  "status": 200
+ },
+ "c2": {
+  "all_empty": {
+   "required_messages": 1,
+   "status": 200,
+   "thanks_shown": false
+  },
+  "mails": 0,
+  "only_body_empty": {
+   "required_messages": 0,
+   "status": 200,
+   "thanks_shown": false
+  },
+  "only_name_empty": {
+   "required_messages": 0,
+   "status": 200,
+   "thanks_shown": false
+  },
+  "only_subject_empty": {
+   "required_messages": 1,
+   "status": 200,
+   "thanks_shown": false
+  },
+  "saved_new": 0
+ },
+ "c3": {
+  "status": 200,
+  "thanks": "Thanks! We've received your message and will get back to you shortly."
+ },
+ "c4": {
+  "status": 403
+ },
+ "c5": {
+  "mails": [
+   {
+    "body": "Subject: Hello\nYour Name: Tester\nYour Email: t@example.com\nPurpose: Question\nBody: hi there",
+    "from": "you@example.com",
+    "subject": "Contact message from Wagtail Demo site",
+    "to": [
+     "us@example.com"
+    ]
+   }
+  ],
+  "saved": [
+   {
+    "body": "Love what you guys are doing with the site so far.",
+    "purpose": "Feedback",
+    "subject": "What's up?",
+    "your_email": "shacker@birdhouse.org",
+    "your_name": "Scot Hacker"
+   },
+   {
+    "body": "hi there",
+    "purpose": "Question",
+    "subject": "Hello",
+    "your_email": "t@example.com",
+    "your_name": "Tester"
+   }
+  ]
+ },
+ "c6": {
+  "message": null,
+  "status": 200,
+  "submissions": 1,
+  "thanks_shown": false
+ }
+}

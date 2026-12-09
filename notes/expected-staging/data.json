@@ -1,0 +1,303 @@
+{
+ "d1": {
+  "images": 37,
+  "pages": 31
+ },
+ "d2": {
+  "about": {
+   "blocks": [
+    "paragraph_block"
+   ],
+   "status": 200,
+   "text": {
+    "head": "Wagtail demo bakery About The Wagtail Bakery About Welcome to the Wagtail Demo Site! If you've gotten this far, congratulations - you're running an instance of a killer content management system written for and on top of Django, the framework for perfectionists with deadlines. What does Wagtail get you that Django alone does not? Focus on content creators/managers, rather than developers (but deve",
+    "len": 1191,
+    "sha1": "0c88f6ae04b1694b4bd802e9dc423af422c6263e"
+   }
+  },
+  "akranes": {
+   "blocks": [
+    "paragraph_block"
+   ],
+   "status": 200,
+   "text": {
+    "head": "Wagtail demo bakery Akranes The Wagtail Bakery Akranes This location is currently open Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o macaroon tootsie roll ice cream. Biscuit caramels apple pie. Marshmallow lollipop gingerbread chocolate powder ice cream tootsie roll. Opening hours MON : 9 a.m. - 6 p.m. TUES : 9 a.m. - 8 p.m. WED : 6 a.m. - 6 p.m",
+    "len": 1553,
+    "sha1": "95597b8b53426aff068ebe0346e7daf4bea925f9"
+   }
+  },
+  "anadama-bread": {
+   "blocks": [],
+   "status": 200,
+   "text": {
+    "head": "Wagtail demo bakery Anadama The Wagtail Bakery Anadama It is not readily agreed exactly when or where the bread originated, except it existed before 1850 in Rockport, Massachusetts. It is thought to have come from the local fishing community, but it may have come through the Finnish community of local stonecutters. Origin United States (New England) Type Yeast bread",
+    "len": 368,
+    "sha1": "bd1d09a959fe15ebf01d0be52c608c29d9f3ec7b"
+   }
+  },
+  "anpan": {
+   "blocks": [],
+   "status": 200,
+   "text": {
+    "head": "Wagtail demo bakery Anpan The Wagtail Bakery Anpan Anpan was first made in 1875, during the Meiji period, by a man called Yasubei Kimura, a samurai who lost his job with the rise of the conscript Imperial Army and the dissolution of the samurai as a social class. Origin Japan Type Sweet bun",
+    "len": 291,
+    "sha1": "62d749b19d499a42044f3dc9bed820d13fc9d01d"
+   }
+  },
+  "appam-hoppers": {
+   "blocks": [],
+   "status": 200,
+   "text": {
+    "head": "Wagtail demo bakery Appam The Wagtail Bakery Appam Appam is a type of pancake made with fermented rice batter and coconut milk. It is a common food in Kerala, Tamil Nadu and Sri Lanka. It is eaten most frequently for breakfast or dinner. Origin India (Kerala) Sri Lanka Type Varies widely",
+    "len": 288,
+    "sha1": "a9f773d3bc34c5c58f1cdd5f14e9bf730a2d4ce3"
+   }
+  },
+  "arepa": {
+   "blocks": [],
+   "status": 200,
+   "text": {
+    "head": "Wagtail demo bakery Arepa The Wagtail Bakery Arepa Arepa is a type of food made of ground maize dough or cooked flour prominent in the cuisine of Colombia and Venezuela. Origin South America (Northern) Type Cornbread",
+    "len": 216,
+    "sha1": "1d037427f160450db380c9d66806f3ce19a2fcd1"
+   }
+  },
+  "bagel": {
+   "blocks": [],
+   "status": 200,
+   "text": {
+    "head": "Wagtail demo bakery Bagel The Wagtail Bakery Bagel Though the origins of bagels are somewhat obscure, it is known that they were widely consumed in eastern European Jewish communities from the 17th century. Origin Polish/Ashkenazi Jewish Type Yeast bread",
+    "len": 254,
+    "sha1": "9a2d11ae5b5a57648b04c6767aa64ef2e05bf7ae"
+   }
+  },
+  "baguette-french-stick-french-bread": {
+   "blocks": [],
+   "status": 200,
+   "text": {
+    "head": "Wagtail demo bakery Baguette The Wagtail Bakery Baguette A baguette has a diameter of about 5 or 6 centimetres and a usual length of about 65 centimetres (26 in), although a baguette can be up to a metre (39 in) long. Origin France Type Yeast bread",
+    "len": 248,
+    "sha1": "ccf2111bde643e4313a390f8c6eef88a9800f20d"
+   }
+  },
+  "bammy": {
+   "blocks": [],
+   "status": 200,
+   "text": {
+    "head": "Wagtail demo bakery Bammy The Wagtail Bakery Bammy Bammies, like wheat bread and tortillas, are served at any meal or consumed as a snack. Origin Jamaica Type Flatbread",
+    "len": 168,
+    "sha1": "62975e607ee78aa1a674b53cd0bbc79383c7683d"
+   }
+  },
+  "bazin": {
+   "blocks": [],
+   "status": 200,
+   "text": {
+    "head": "Wagtail demo bakery Bazin The Wagtail Bakery Bazin When consumed, bazin may be \"crumpled and eaten with the fingers.\" Origin Libya Type Unleavened bread",
+    "len": 152,
+    "sha1": "70232a689c625cb14a6f5dc187292ca71dfe7176"
+   }
+  },
+  "bhakri": {
+   "blocks": [],
+   "status": 200,
+   "text": {
+    "head": "Wagtail demo bakery Bhakri The Wagtail Bakery Bhakri Bhakri is a round flat unleavened bread often used in the cuisine of the state of mainly Maharashtra, but also in Gujarat. Origin India Pakistan Type Unleavened Flatbread",
+    "len": 223,
+    "sha1": "12e2037be896081df5d229d4955a54fcd1f4f8fd"
+   }
+  },
+  "black-bread": {
+   "blocks": [],
+   "status": 200,
+   "text": {
+    "head": "Wagtail demo bakery Black bread The Wagtail Bakery Black bread Rye bread is a type of bread made with various proportions of flour from rye grain Origin Scandinavia Type Rye bread",
+    "len": 179,
+    "sha1": "1ed2cbbe3d46bb8cc66f946bc346623f8032dfbd"
+   }
+  },
+  "bolani": {
+   "blocks": [],
+   "status": 200,
+   "text": {
+    "head": "Wagtail demo bakery Bolani The Wagtail Bakery Bolani Perakai is made for special occasions like birthday parties, engagement parties or holidays. Origin Afghanistan Type Flatbread",
+    "len": 179,
+    "sha1": "9877dda91ee065444abeda2de03c66a5ab6a3928"
+   }
+  },
+  "bread-circuses": {
+   "blocks": [
+    "paragraph_block",
+    "image_block",
+    "paragraph_block",
+    "image_block"
+   ],
+   "status": 200,
+   "text": {
+    "head": "Wagtail demo bakery Bread and Circuses The Wagtail Bakery Bread and Circuses The art of baking Baking is a method of cooking food that uses prolonged dry heat, normally in an oven, but also in hot ashes, or on hot stones. The most common baked item is bread but many other types of foods are baked. Olivia Ava Feb. 14, 2019 Heat is gradually transferred \"from the surface of cakes, cookies, and bread",
+    "len": 1385,
+    "sha1": "8c7954aeb22785651c16b33871356b45b4774951"
+   }
+  },
+  "contact-us": {
+   "blocks": [
+    "paragraph_block"
+   ],
+   "status": 200,
+   "text": {
+    "head": "Wagtail demo bakery Contact Us The Wagtail Bakery Contact Us We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site. This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in ",
+    "len": 556,
+    "sha1": "3aad4c2ec7960c657a9fd03429d3f94f6d66a3c9"
+   }
+  },
+  "desserts-benefits": {
+   "blocks": [
+    "paragraph_block",
+    "image_block",
+    "paragraph_block"
+   ],
+   "status": 200,
+   "text": {
+    "head": "Wagtail demo bakery Desserts with Benefits The Wagtail Bakery Desserts with Benefits Banana toffee chocolate pie? A Boston cream pie is a yellow butter cake that is filled with custard or cream and topped with chocolate glaze. Olivia Ava Feb. 24, 2019 Despite its name, it is in fact a cake, and not a pie.[2] The dessert acquired its name when cakes and pies were cooked in the same pans, and the wo",
+    "len": 1942,
+    "sha1": "a54e9ec8eaaf9d88a5879f21b810c22c60c455a1"
+   }
+  },
+  "gallery": {
+   "blocks": [],
+   "status": 200,
+   "text": {
+    "head": "Wagtail demo bakery Gallery The Wagtail Bakery Gallery Some of our best-baked images, from around the world. Breads 1 Breads 2 Breads 3 Breads 4 Breads 5 Breads 6 Yeast Bedouins Ølandshvedebrød Soda Bread Sandwich Bread",
+    "len": 219,
+    "sha1": "4cdf1b5b8fd8835294a8c7bb254a778de5f0d1ea"
+   }
+  },
+  "hofn": {
+   "blocks": [
+    "paragraph_block"
+   ],
+   "status": 200,
+   "text": {
+    "head": "Wagtail demo bakery Höfn The Wagtail Bakery Höfn This location is currently open Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o macaroon tootsie roll ice cream. Biscuit caramels apple pie. Marshmallow lollipop gingerbread chocolate powder ice cream tootsie roll. Opening hours MON : 9 a.m. - 6 p.m. TUES : 9 a.m. - 8 p.m. WED : 6 a.m. - 6 p.m. THUR",
+    "len": 1555,
+    "sha1": "d99bb7ae2ef85a3ecd0627c0c91887004b493d33"
+   }
+  },
+  "home": {
+   "blocks": [
+    "paragraph_block"
+   ],
+   "status": 200,
+   "text": {
+    "head": "Wagtail demo bakery Home The Wagtail Bakery Welcome to the Wagtail Bakery! A sample site designed to demonstrate the capabilities of the Wagtail Content Management System. Learn more about Wagtail Our most excellent bread There's a lot that we can say about our bread but frankly we think you need to taste it to believe it. Crafted from lines of Python, Django and the old staples of HTML, CSS and J",
+    "len": 1975,
+    "sha1": "57cae0a602a3bd675d828ed5cb2da14e27f3780a"
+   }
+  },
+  "icelandic-baking": {
+   "blocks": [
+    "paragraph_block",
+    "image_block",
+    "paragraph_block",
+    "image_block",
+    "paragraph_block"
+   ],
+   "status": 200,
+   "text": {
+    "head": "Wagtail demo bakery The Great Icelandic Baking Show The Wagtail Bakery The Great Icelandic Baking Show Viking bakeries and Norse donuts Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through to the present. Lightnin' Hopkins March 21, 2019 Four grain types dominated in the Nordic countries: barley and rye are the oldest; wheat and oats are more recen",
+    "len": 3370,
+    "sha1": "d6d7ae96a87be1ecdbcc5b2acf76b0ff85082473"
+   }
+  },
+  "joy-baking-soda": {
+   "blocks": [
+    "paragraph_block",
+    "image_block",
+    "paragraph_block",
+    "image_block"
+   ],
+   "status": 200,
+   "text": {
+    "head": "Wagtail demo bakery The Joy of (Baking) Soda The Wagtail Bakery The Joy of (Baking) Soda The ingredients of traditional soda bread are flour, bread soda, salt, and buttermilk. During the early years of European settlement of the Americas, settlers and some groups of Indigenous peoples of the Americas used soda or pearl ash, more commonly known as potash (pot ash) or potassium carbonate, as a leave",
+    "len": 1617,
+    "sha1": "2d1f148dc82848f4f236ce311a4e97851b96049f"
+   }
+  },
+  "london": {
+   "blocks": [
+    "paragraph_block",
+    "heading_block",
+    "paragraph_block"
+   ],
+   "status": 200,
+   "text": {
+    "head": "Wagtail demo bakery Vik The Wagtail Bakery Vik This location is currently open Chocolate bar tiramisu toffee. Topping pie powder candy canes jujubes liquorice. Apple pie muffin marshmallow tiramisu powder cotton candy topping. Apple pie tiramisu marshmallow sesame snaps. Opening hours MON : 6 a.m. - 8 p.m. TUES : 5 a.m. - 9 p.m. WED : 8 a.m. - 6 p.m. THUR : 7 a.m. - 7 p.m. FRI : Closed SAT : 7 a.m",
+    "len": 1573,
+    "sha1": "eb2760db0e2671e7c81020986ae86710d324e0f3"
+   }
+  },
+  "new-york": {
+   "blocks": [
+    "paragraph_block",
+    "heading_block",
+    "paragraph_block"
+   ],
+   "status": 200,
+   "text": {
+    "head": "Wagtail demo bakery Hof The Wagtail Bakery Hof This location is currently open Pie gingerbread cake caramels chocolate cake tiramisu wafer. Gummi bears chupa chups chocolate. Topping chupa chups bonbon cake pie caramels. Pie gingerbread cake caramels chocolate cake tiramisu wafer. Opening hours MON : 8 a.m. - 6 p.m. TUES : 8 a.m. - 8 p.m. WED : 8 a.m. - 8 p.m. THUR : 8 a.m. - 5 p.m. FRI : 8 a.m. -",
+    "len": 2009,
+    "sha1": "8a9583a6501cd9aaf351c3c4a3d31ceaeceef3a1"
+   }
+  },
+  "reykjavik": {
+   "blocks": [
+    "paragraph_block"
+   ],
+   "status": 200,
+   "text": {
+    "head": "Wagtail demo bakery Reykjavik The Wagtail Bakery Reykjavik This location is currently open Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o macaroon tootsie roll ice cream. Biscuit caramels apple pie. Marshmallow lollipop gingerbread chocolate powder ice cream tootsie roll. Opening hours MON : 9 a.m. - 6 p.m. TUES : 9 a.m. - 8 p.m. WED : 6 a.m. - 6",
+    "len": 1559,
+    "sha1": "f7b27f6bef79c6975aa4b6a1d440c4b7aee7b612"
+   }
+  },
+  "sliced-bread": {
+   "blocks": [
+    "paragraph_block",
+    "block_quote",
+    "image_block",
+    "paragraph_block"
+   ],
+   "status": 200,
+   "text": {
+    "head": "Wagtail demo bakery The Greatest Thing Since Sliced Bread The Wagtail Bakery The Greatest Thing Since Sliced Bread Innovation in the brick oven Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to be used for the preparation of sandwiches. Roberta Johnson Lightnin' Hopkins Feb. 2, 2019 Sandwich breads are produced in many varieties, such as white, whole whea",
+    "len": 2252,
+    "sha1": "e556fba78b4afab79e5e729caf77afa8024506d1"
+   }
+  },
+  "wellington": {
+   "blocks": [
+    "paragraph_block",
+    "heading_block",
+    "paragraph_block"
+   ],
+   "status": 200,
+   "text": {
+    "head": "Wagtail demo bakery Selfoss The Wagtail Bakery Selfoss Sorry, this location is currently closed Gummies dessert cake pastry jujubes cotton candy apple pie chocolate bar muffin. Bonbon soufflé icing brownie cheesecake candy canes. Sesame snaps chocolate pudding soufflé powder pastry pastry jelly beans. Chocolate cake caramels gingerbread bear claw gingerbread jelly-o. Opening hours MON : 8 a.m. - 6",
+    "len": 2033,
+    "sha1": "f563dea798c28c28a67411ad8199570de0d07156"
+   }
+  },
+  "wild-yeast": {
+   "blocks": [
+    "paragraph_block",
+    "image_block"
+   ],
+   "status": 200,
+   "text": {
+    "head": "Wagtail demo bakery Tracking Wild Yeast The Wagtail Bakery Tracking Wild Yeast The art of cultivating yeast Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal species that can take both forms (depending on temperature or other conditions) are called dimorphic fungi (\"dimorphic\" means \"having two forms\"). Roberta Johnson Jan. 12, 2019 Yeasts are e",
+    "len": 2661,
+    "sha1": "0b5a9ee9a68238100916729a11bd28db86a5f983"
+   }
+  }
+ }
+}

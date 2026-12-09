@@ -1,0 +1,226 @@
+{
+ "l1": {
+  "locations": [
+   [
+    "Akranes",
+    "/locations/akranes/"
+   ],
+   [
+    "Hof",
+    "/locations/new-york/"
+   ],
+   [
+    "Höfn",
+    "/locations/hofn/"
+   ],
+   [
+    "Reykjavik",
+    "/locations/reykjavik/"
+   ],
+   [
+    "Selfoss",
+    "/locations/wellington/"
+   ],
+   [
+    "Vik",
+    "/locations/london/"
+   ]
+  ],
+  "map_links": [
+   "https://google.com/maps/?q=64.3214253,-22.0674947",
+   "https://google.com/maps/?q=63.9095213,-16.7093877",
+   "https://google.com/maps/?q=64.2518583,-15.2037097",
+   "https://google.com/maps/?q=64.144018, -21.950953",
+   "https://google.com/maps/?q=63.9375899, -21.0419085",
+   "https://google.com/maps/?q=63.419061,-19.0064982"
+  ],
+  "status": 200
+ },
+ "l2": {
+  "akranes": [
+   "MON : 9 a.m. - 6 p.m.",
+   "TUES : 9 a.m. - 8 p.m.",
+   "WED : 6 a.m. - 6 p.m.",
+   "THUR : 9 a.m. - 10 p.m.",
+   "FRI : 9 a.m. - 6 p.m.",
+   "SAT : 9 a.m. - 1 p.m.",
+   "SUN : Closed"
+  ],
+  "hofn": [
+   "MON : 9 a.m. - 6 p.m.",
+   "TUES : 9 a.m. - 8 p.m.",
+   "WED : 6 a.m. - 6 p.m.",
+   "THUR : 9 a.m. - 10 p.m.",
+   "FRI : 9 a.m. - 6 p.m.",
+   "SAT : 9 a.m. - 1 p.m.",
+   "SUN : Closed"
+  ],
+  "london": [
+   "MON : 6 a.m. - 8 p.m.",
+   "TUES : 5 a.m. - 9 p.m.",
+   "WED : 8 a.m. - 6 p.m.",
+   "THUR : 7 a.m. - 7 p.m.",
+   "FRI : Closed",
+   "SAT : 7 a.m. - 7 p.m.",
+   "SUN : 9 a.m. - noon"
+  ],
+  "new-york": [
+   "MON : 8 a.m. - 6 p.m.",
+   "TUES : 8 a.m. - 8 p.m.",
+   "WED : 8 a.m. - 8 p.m.",
+   "THUR : 8 a.m. - 5 p.m.",
+   "FRI : 8 a.m. - 5 p.m.",
+   "SAT : Closed",
+   "SUN : Closed"
+  ],
+  "reykjavik": [
+   "MON : 9 a.m. - 6 p.m.",
+   "TUES : 9 a.m. - 8 p.m.",
+   "WED : 6 a.m. - 6 p.m.",
+   "THUR : 9 a.m. - 10 p.m.",
+   "FRI : 9 a.m. - 6 p.m.",
+   "SAT : 9 a.m. - 1 p.m.",
+   "SUN : Closed"
+  ],
+  "wellington": [
+   "MON : 8 a.m. - 6 p.m.",
+   "TUES : Closed",
+   "WED : 9 a.m. - 6 p.m.",
+   "THUR : 9 a.m. - 6 p.m.",
+   "FRI : 9 a.m. - 6 p.m.",
+   "SAT : 7 a.m. - 1 p.m.",
+   "SUN : Closed"
+  ]
+ },
+ "l3": {
+  "akranes": "This location is currently open",
+  "hofn": "This location is currently open",
+  "london": "Sorry, this location is currently closed",
+  "new-york": "Sorry, this location is currently closed",
+  "reykjavik": "This location is currently open",
+  "wellington": "Sorry, this location is currently closed"
+ },
+ "l4": {
+  "akranes": {
+   "lat": [
+    "64.3214253",
+    "64.3214253"
+   ],
+   "lng": [
+    "-22.0674947",
+    "-22.0674947"
+   ],
+   "maps_src": [
+    "https://maps.googleapis.com/maps/api/js?key=<KEY>&callback=initMap"
+   ]
+  },
+  "hofn": {
+   "lat": [
+    "64.2518583",
+    "64.2518583"
+   ],
+   "lng": [
+    "-15.2037097",
+    "-15.2037097"
+   ],
+   "maps_src": [
+    "https://maps.googleapis.com/maps/api/js?key=<KEY>&callback=initMap"
+   ]
+  },
+  "london": {
+   "lat": [
+    "63.419061",
+    "63.419061"
+   ],
+   "lng": [
+    "-19.0064982",
+    "-19.0064982"
+   ],
+   "maps_src": [
+    "https://maps.googleapis.com/maps/api/js?key=<KEY>&callback=initMap"
+   ]
+  },
+  "new-york": {
+   "lat": [
+    "63.9095213",
+    "63.9095213"
+   ],
+   "lng": [
+    "-16.7093877",
+    "-16.7093877"
+   ],
+   "maps_src": [
+    "https://maps.googleapis.com/maps/api/js?key=<KEY>&callback=initMap"
+   ]
+  },
+  "reykjavik": {
+   "lat": [
+    "64.144018",
+    "64.144018"
+   ],
+   "lng": [
+    "-21.950953",
+    "-21.950953"
+   ],
+   "maps_src": [
+    "https://maps.googleapis.com/maps/api/js?key=<KEY>&callback=initMap"
+   ]
+  },
+  "wellington": {
+   "lat": [
+    "63.9375899",
+    "63.9375899"
+   ],
+   "lng": [
+    "-21.0419085",
+    "-21.0419085"
+   ],
+   "maps_src": [
+    "https://maps.googleapis.com/maps/api/js?key=<KEY>&callback=initMap"
+   ]
+  }
+ },
+ "l5": {
+  "12-07 08:59 reykjavik": "Sorry, this location is currently closed",
+  "12-07 09:00 reykjavik": "This location is currently open",
+  "12-07 12:00 akranes": "This location is currently open",
+  "12-07 12:00 hofn": "This location is currently open",
+  "12-07 12:00 london": "This location is currently open",
+  "12-07 12:00 new-york": "This location is currently open",
+  "12-07 12:00 reykjavik": "This location is currently open",
+  "12-07 12:00 wellington": "This location is currently open",
+  "12-07 18:00 reykjavik": "This location is currently open",
+  "12-07 18:01 reykjavik": "Sorry, this location is currently closed",
+  "12-08 12:00 akranes": "Sorry, this location is currently closed",
+  "12-08 12:00 hofn": "Sorry, this location is currently closed",
+  "12-08 12:00 london": "Sorry, this location is currently closed",
+  "12-08 12:00 new-york": "Sorry, this location is currently closed",
+  "12-08 12:00 reykjavik": "Sorry, this location is currently closed",
+  "12-08 12:00 wellington": "Sorry, this location is currently closed",
+  "12-09 05:59 reykjavik": "Sorry, this location is currently closed",
+  "12-09 06:00 reykjavik": "This location is currently open",
+  "12-10 12:00 akranes": "Sorry, this location is currently closed",
+  "12-10 12:00 hofn": "Sorry, this location is currently closed",
+  "12-10 12:00 london": "Sorry, this location is currently closed",
+  "12-10 12:00 new-york": "Sorry, this location is currently closed",
+  "12-10 12:00 reykjavik": "Sorry, this location is currently closed",
+  "12-10 12:00 wellington": "Sorry, this location is currently closed",
+  "12-10 21:59 reykjavik": "Sorry, this location is currently closed",
+  "12-10 22:00 reykjavik": "Sorry, this location is currently closed",
+  "12-10 22:01 reykjavik": "Sorry, this location is currently closed",
+  "12-11 12:00 reykjavik": "This location is currently open",
+  "12-12 12:59 reykjavik": "This location is currently open",
+  "12-12 13:00 reykjavik": "This location is currently open",
+  "12-12 13:01 reykjavik": "Sorry, this location is currently closed",
+  "12-13 12:00 akranes": "Sorry, this location is currently closed",
+  "12-13 12:00 hofn": "Sorry, this location is currently closed",
+  "12-13 12:00 london": "This location is currently open",
+  "12-13 12:00 new-york": "Sorry, this location is currently closed",
+  "12-13 12:00 reykjavik": "Sorry, this location is currently closed",
+  "12-13 12:00 wellington": "Sorry, this location is currently closed"
+ },
+ "l6": {
+  "key": "AIzaSyD31CT9P9KxvNUJOwDq2kcFEIG8ADgaFgw",
+  "key_is_setting": true
+ }
+}

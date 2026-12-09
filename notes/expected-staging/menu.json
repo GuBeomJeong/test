@@ -1,0 +1,177 @@
+{
+ "m1": {
+  "logo": [
+   "The Wagtail Bakery",
+   "/"
+  ],
+  "status": 200
+ },
+ "m2": [
+  [
+   "Breads",
+   "/breads/",
+   200
+  ],
+  [
+   "Locations",
+   "/locations/",
+   200
+  ],
+  [
+   "Blog",
+   "/blog/",
+   200
+  ],
+  [
+   "Gallery",
+   "/gallery/",
+   200
+  ],
+  [
+   "Contact Us",
+   "/contact-us/",
+   200
+  ],
+  [
+   "About",
+   "/about/",
+   200
+  ]
+ ],
+ "m3": [
+  [
+   "Breads",
+   "/breads/"
+  ],
+  [
+   "Locations",
+   "/locations/"
+  ],
+  [
+   "Blog",
+   "/blog/"
+  ],
+  [
+   "Gallery",
+   "/gallery/"
+  ],
+  [
+   "Contact Us",
+   "/contact-us/"
+  ],
+  [
+   "About",
+   "/about/"
+  ]
+ ],
+ "m4": {
+  "button_expanded": "false",
+  "button_label": "Mobile menu",
+  "menu_collapsed_at_start": true
+ },
+ "m5": {
+  "target": "#main-navigation",
+  "target_is_main_menu": true,
+  "toggle": "collapse"
+ },
+ "m6": {
+  "menus": 1
+ },
+ "m7": {
+  "files_found": {
+   "/static/js/bootstrap.min.js": true,
+   "/static/js/jquery-1.12.4.min.js": true
+  },
+  "scripts": [
+   "/static/js/jquery-1.12.4.min.js",
+   "/static/js/bootstrap.min.js"
+  ]
+ },
+ "m8": {
+  "/": {
+   "active": [],
+   "breadcrumb": [
+    [],
+    ""
+   ],
+   "footer": "Copyright The Wagtail Bakery , 2019. All rights reserved. \"If you read a lot you're well read / If you eat a lot you're well bread.\"",
+   "status": 200
+  },
+  "/about/": {
+   "active": [
+    "About"
+   ],
+   "breadcrumb": [
+    [
+     [
+      "Home",
+      "/"
+     ]
+    ],
+    "Home About"
+   ],
+   "footer": "Copyright The Wagtail Bakery , 2019. All rights reserved. \"If you read a lot you're well read / If you eat a lot you're well bread.\"",
+   "status": 200
+  },
+  "/blog/wild-yeast/": {
+   "active": [
+    "Blog"
+   ],
+   "breadcrumb": [
+    [
+     [
+      "Home",
+      "/"
+     ],
+     [
+      "Blog",
+      "/blog/"
+     ]
+    ],
+    "Home Blog Tracking Wild Yeast"
+   ],
+   "footer": "Copyright The Wagtail Bakery , 2019. All rights reserved. \"If you read a lot you're well read / If you eat a lot you're well bread.\"",
+   "status": 200
+  },
+  "/breads/bolani/": {
+   "active": [
+    "Breads"
+   ],
+   "breadcrumb": [
+    [
+     [
+      "Home",
+      "/"
+     ],
+     [
+      "Breads",
+      "/breads/"
+     ]
+    ],
+    "Home Breads Bolani"
+   ],
+   "footer": "Copyright The Wagtail Bakery , 2019. All rights reserved. \"If you read a lot you're well read / If you eat a lot you're well bread.\"",
+   "status": 200
+  },
+  "/locations/reykjavik/": {
+   "active": [
+    "Locations"
+   ],
+   "breadcrumb": [
+    [
+     [
+      "Home",
+      "/"
+     ],
+     [
+      "Locations",
+      "/locations/"
+     ]
+    ],
+    "Home Locations Reykjavik"
+   ],
+   "footer": "Copyright The Wagtail Bakery , 2019. All rights reserved. \"If you read a lot you're well read / If you eat a lot you're well bread.\"",
+   "status": 200
+  }
+ }
+}

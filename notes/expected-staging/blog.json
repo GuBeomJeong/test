@@ -1,0 +1,236 @@
+{
+ "b1": {
+  "posts": [
+   [
+    "The Great Icelandic Baking Show Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through … March 21, 2019 by Lightnin' Hopkins",
+    "/blog/icelandic-baking/"
+   ],
+   [
+    "Desserts with Benefits A Boston cream pie is a yellow butter cake that is filled with custard or … Feb. 24, 2019 by Olivia Ava",
+    "/blog/desserts-benefits/"
+   ],
+   [
+    "Bread and Circuses Baking is a method of cooking food that uses prolonged dry heat, normally in an … Feb. 14, 2019 by Olivia Ava",
+    "/blog/bread-circuses/"
+   ],
+   [
+    "The Joy of (Baking) Soda During the early years of European settlement of the Americas, settlers and some groups of … Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+    "/blog/joy-baking-soda/"
+   ],
+   [
+    "The Greatest Thing Since Sliced Bread Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to … Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins",
+    "/blog/sliced-bread/"
+   ],
+   [
+    "Tracking Wild Yeast Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal … Jan. 12, 2019 by Roberta Johnson",
+    "/blog/wild-yeast/"
+   ]
+  ],
+  "status": 200
+ },
+ "b2": [
+  [
+   "baking",
+   "/blog/tags/baking"
+  ],
+  [
+   "dessert",
+   "/blog/tags/dessert"
+  ],
+  [
+   "fermentation",
+   "/blog/tags/fermentation"
+  ],
+  [
+   "fire",
+   "/blog/tags/fire"
+  ],
+  [
+   "grain",
+   "/blog/tags/grain"
+  ],
+  [
+   "sandwich",
+   "/blog/tags/sandwich"
+  ],
+  [
+   "soda",
+   "/blog/tags/soda"
+  ],
+  [
+   "yeast",
+   "/blog/tags/yeast"
+  ]
+ ],
+ "b3": {
+  "active_menu": [],
+  "breadcrumb": [],
+  "h1": [
+   ""
+  ],
+  "heading": "Viewing all blog posts by yeast",
+  "posts": [
+   [
+    "Tracking Wild Yeast Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal … Jan. 12, 2019 by Roberta Johnson",
+    "/blog/wild-yeast/"
+   ],
+   [
+    "Bread and Circuses Baking is a method of cooking food that uses prolonged dry heat, normally in an … Feb. 14, 2019 by Olivia Ava",
+    "/blog/bread-circuses/"
+   ],
+   [
+    "The Joy of (Baking) Soda During the early years of European settlement of the Americas, settlers and some groups of … Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+    "/blog/joy-baking-soda/"
+   ]
+  ],
+  "status": 200
+ },
+ "b4": {
+  "final_status": 200,
+  "notice": "There are no blog posts tagged with \"nope\"",
+  "posts_shown": 6,
+  "redirects": [
+   [
+    "/blog/tags/nope/",
+    301
+   ],
+   [
+    "/blog/",
+    302
+   ]
+  ]
+ },
+ "b5": {
+  "href": "/blog/tags/baking",
+  "location": "/blog/tags/baking/",
+  "status": 301
+ },
+ "b6": {
+  "bread-circuses": {
+   "h1": [
+    "Bread and Circuses"
+   ],
+   "status": 200,
+   "tags": [
+    [
+     "yeast",
+     "/blog/tags/yeast"
+    ],
+    [
+     "fire",
+     "/blog/tags/fire"
+    ]
+   ],
+   "text": {
+    "head": "Wagtail demo bakery Bread and Circuses The Wagtail Bakery Bread and Circuses The art of baking Baking is a method of cooking food that uses prolonged dry heat, normally in an oven, but also in hot ashes, or on hot stones. The most common baked item is bread but many other types of foods are baked. Olivia Ava Feb. 14, 2019 Heat is gradually transferred \"from the surface of cakes, cookies, and bread",
+    "len": 1385,
+    "sha1": "8c7954aeb22785651c16b33871356b45b4774951"
+   }
+  },
+  "desserts-benefits": {
+   "h1": [
+    "Desserts with Benefits"
+   ],
+   "status": 200,
+   "tags": [
+    [
+     "dessert",
+     "/blog/tags/dessert"
+    ]
+   ],
+   "text": {
+    "head": "Wagtail demo bakery Desserts with Benefits The Wagtail Bakery Desserts with Benefits Banana toffee chocolate pie? A Boston cream pie is a yellow butter cake that is filled with custard or cream and topped with chocolate glaze. Olivia Ava Feb. 24, 2019 Despite its name, it is in fact a cake, and not a pie.[2] The dessert acquired its name when cakes and pies were cooked in the same pans, and the wo",
+    "len": 1942,
+    "sha1": "a54e9ec8eaaf9d88a5879f21b810c22c60c455a1"
+   }
+  },
+  "icelandic-baking": {
+   "h1": [
+    "The Great Icelandic Baking Show"
+   ],
+   "status": 200,
+   "tags": [
+    [
+     "grain",
+     "/blog/tags/grain"
+    ],
+    [
+     "fermentation",
+     "/blog/tags/fermentation"
+    ]
+   ],
+   "text": {
+    "head": "Wagtail demo bakery The Great Icelandic Baking Show The Wagtail Bakery The Great Icelandic Baking Show Viking bakeries and Norse donuts Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through to the present. Lightnin' Hopkins March 21, 2019 Four grain types dominated in the Nordic countries: barley and rye are the oldest; wheat and oats are more recen",
+    "len": 3370,
+    "sha1": "d6d7ae96a87be1ecdbcc5b2acf76b0ff85082473"
+   }
+  },
+  "joy-baking-soda": {
+   "h1": [
+    "The Joy of (Baking) Soda"
+   ],
+   "status": 200,
+   "tags": [
+    [
+     "grain",
+     "/blog/tags/grain"
+    ],
+    [
+     "soda",
+     "/blog/tags/soda"
+    ],
+    [
+     "yeast",
+     "/blog/tags/yeast"
+    ]
+   ],
+   "text": {
+    "head": "Wagtail demo bakery The Joy of (Baking) Soda The Wagtail Bakery The Joy of (Baking) Soda The ingredients of traditional soda bread are flour, bread soda, salt, and buttermilk. During the early years of European settlement of the Americas, settlers and some groups of Indigenous peoples of the Americas used soda or pearl ash, more commonly known as potash (pot ash) or potassium carbonate, as a leave",
+    "len": 1617,
+    "sha1": "2d1f148dc82848f4f236ce311a4e97851b96049f"
+   }
+  },
+  "sliced-bread": {
+   "h1": [
+    "The Greatest Thing Since Sliced Bread"
+   ],
+   "status": 200,
+   "tags": [
+    [
+     "sandwich",
+     "/blog/tags/sandwich"
+    ],
+    [
+     "baking",
+     "/blog/tags/baking"
+    ]
+   ],
+   "text": {
+    "head": "Wagtail demo bakery The Greatest Thing Since Sliced Bread The Wagtail Bakery The Greatest Thing Since Sliced Bread Innovation in the brick oven Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to be used for the preparation of sandwiches. Roberta Johnson Lightnin' Hopkins Feb. 2, 2019 Sandwich breads are produced in many varieties, such as white, whole whea",
+    "len": 2252,
+    "sha1": "e556fba78b4afab79e5e729caf77afa8024506d1"
+   }
+  },
+  "wild-yeast": {
+   "h1": [
+    "Tracking Wild Yeast"
+   ],
+   "status": 200,
+   "tags": [
+    [
+     "yeast",
+     "/blog/tags/yeast"
+    ],
+    [
+     "fermentation",
+     "/blog/tags/fermentation"
+    ]
+   ],
+   "text": {
+    "head": "Wagtail demo bakery Tracking Wild Yeast The Wagtail Bakery Tracking Wild Yeast The art of cultivating yeast Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal species that can take both forms (depending on temperature or other conditions) are called dimorphic fungi (\"dimorphic\" means \"having two forms\"). Roberta Johnson Jan. 12, 2019 Yeasts are e",
+    "len": 2661,
+    "sha1": "0b5a9ee9a68238100916729a11bd28db86a5f983"
+   }
+  }
+ }
+}
